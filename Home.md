@@ -1,1 +1,1 @@
-Welcome to the kisallioppiminen-frontend wiki!
+Tervetuloa kisallioppiminen-frontend wikiin!
