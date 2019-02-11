@@ -1,4 +1,4 @@
-[suoraan idyll ohjeisiin](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje).
+[suoraan idyll ohjeisiin](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje)
 # Kurssimateriaalin luominen ja muokkaus
 ### Työympäristön luominen
 
