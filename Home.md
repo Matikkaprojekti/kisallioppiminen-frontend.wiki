@@ -1,5 +1,9 @@
 [suoraan idyll ohjeisiin](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje)
 # Kurssimateriaalin luominen ja muokkaus
+
+### Alkutoimet
+1. Asenna [node.js](https://nodejs.org/en/) 
+
 ### Työympäristön luominen
 
 1. Kloonaa projekti `git clone https://github.com/Matikkaprojekti/kisallioppiminen-frontend.git`
