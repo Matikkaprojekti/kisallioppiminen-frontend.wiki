@@ -1,3 +1,4 @@
+[suoraan idyll ohjeisiin](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje).
 ### Työympäristön luominen
 
 1. Kloonaa projekti `git clone https://github.com/Matikkaprojekti/kisallioppiminen-frontend.git`
