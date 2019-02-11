@@ -2,7 +2,7 @@
 # Kurssimateriaalin luominen ja muokkaus
 
 ### Alkutoimet
-1. Asenna [node.js](https://nodejs.org/en/) 
+1. Asenna itsellesi [node.js](https://nodejs.org/en/) 
 
 ### Työympäristön luominen
 
