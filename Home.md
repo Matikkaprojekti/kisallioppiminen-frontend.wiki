@@ -5,7 +5,8 @@
 1. Asenna itsellesi [node.js](https://nodejs.org/en/) 
 
 ### Työympäristön luominen
-
+1. Forkkaa reposterio itsellesi, aloita painamalla ylhäällä olevaa fork nappulaa
+![Location of forwk button](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_fork_button.png)
 1. Kloonaa projekti `git clone https://github.com/Matikkaprojekti/kisallioppiminen-frontend.git`
 2. Vaihda kansio `cd kisallioppiminen-frontend/`
 3. Suorita `npm install`
@@ -16,7 +17,37 @@
 2. Luo uusi kansio kurssiasi varten `mkdir <kurssin tunnus>`
 3. Kurssin sisältö kirjoitetaan [Idyll-kielellä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje).
 4. Lisää kurssin tiedot `content_config.json` -tiedostoon.
-
+```
+[
+  {
+    "id": "1",
+    "courseName": "MAY1 - Luvut ja lukujonot",
+    "quickLinks": ["Luvut ja laskutoimitukset", "Potenssit ja logaritmit", "Lukujonot ja summat", "Funktio", "Potenssilaskenta"],
+    "contentFiles": [
+      {
+        "version": 1.0,
+        "path": "./content/may1/version1.idl"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "courseName": "MAA2 - Polynomifunktiot ja -yhtälöt",
+    "quickLinks": ["Ensimmäisen asteen polynomifunktio"],
+    "contentFiles": [
+      {
+        "version": 1.0,
+        "path": "./content/maa2/version1.idl"
+      },
+      {
+        "version": 2.0,
+        "path": "./content/maa2/version2.idl"
+      }
+    ]
+  },
+ //...
+]
+```
 ![Example image](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/test.jpg)
 
 5. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
