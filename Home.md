@@ -98,9 +98,11 @@ Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 8. Mene selaimella osoitteeseen `localhost:3000`
 
 ### Olemassa olevan version muokkaaminen
+
 HUOM! On suositeltavaa, että et muokkaa toisten tekemiä versioita ilman heidän lupaa, voit hyvin tehdä oman version johon olet kopioinut toisen kurssin ja teet siihen haluamasi muutokset.
 
 1. Mene muokkamaan haluamaasi kurssin versionta `./content/<kurssin tunnus>/<version nimi>.idl`
+2. Koska uusia tiedostoja tai kansioita ei luotu voit tallentamisen jälkeen jatkaa eteenpäin
 
 ### Muutosten saaminen sivustolle
 1. Siirry juuri kansioon
