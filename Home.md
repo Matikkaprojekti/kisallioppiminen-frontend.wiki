@@ -19,9 +19,10 @@ Voit halutessasi käyttää SSH linkkiä painamalla "Use SSH", mutta jos et tied
 ### Uuden kurssin luominen
 
 1. Siirry kurssien materiaalit sisältävään kansioon. `cd content`
-2. Jos luot kokonaan uutta kurssia, luo uusi kansio kurssiasi varten `mkdir <kurssin tunnus>`
+2. Jos luot kokonaan uutta kurssia, luo uusi kansio kurssiasi varten `mkdir <kurssin tunnus>`.
 Jos teet uutta versiota olemassa olevasta kurssista, siirry seuraavaan vaiheeseen.
-3. Siirry kurssin kansioon `cd <kurssin tunnus>`
+3. Siirry kurssin kansioon `cd <kurssin tunnus>`.
+3. Luo uusi Idyll-tiedosto `touch <version nimi>.idl`
 3. Kurssin sisältö kirjoitetaan [Idyll-kielellä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje).
 4. Lisää kurssin tiedot `content_config.json` -tiedostoon. Alla esimerkki vaadituista tiedoista ja syntaksista.
 ```
