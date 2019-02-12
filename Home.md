@@ -106,11 +106,11 @@ Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 
 ![Pull request buttons](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/pull_request_buttons.png)
 
-6. Paina `Create pull request`
+6. Paina seuraavaksi `Create pull request`
 
 ![Create pull request](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/create_pull_request.png)
 
-7. Lisää sopiva otsikko ja haluamasi kommentti
+7. Lisää sopiva otsikko, haluamasi kommentti ja paina `Create pull request`
 
 ![title, comment and create](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/title_and_message.png)
 
