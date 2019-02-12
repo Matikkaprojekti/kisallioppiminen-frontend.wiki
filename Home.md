@@ -24,7 +24,7 @@ Jos teet uutta versiota olemassa olevasta kurssista, siirry seuraavaan vaiheesee
 3. Siirry kurssin kansioon `cd <kurssin tunnus>`.
 3. Luo uusi Idyll-tiedosto `touch <version nimi>.idl`, johon kirjoitetaan koko kurssin sisältö.
 3. Kurssin sisältö kirjoitetaan [Idyll-kielellä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje).
-4. Lisää kurssin tiedot `content` -kansiossa olevaan `content_config.json` -tiedostoon. Alla esimerkki vaadituista tiedoista ja syntaksista.
+4. Lisää kurssin tiedot `content` -kansiossa olevaan `content_config.json` -tiedostoon. Alla esimerkki ja selitys vaadituista tiedoista ja syntaksista.
 ```
 [
   {
