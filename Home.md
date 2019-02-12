@@ -97,7 +97,12 @@ Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 7. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
 8. Mene selaimella osoitteeseen `localhost:3000`
 
-### Kurssin saaminen sivustolle
+### Olemassa olevan version muokkaaminen
+HUOM! On suositeltavaa, että et muokkaa toisten tekemiä versioita ilman heidän lupaa, voit hyvin tehdä oman version johon olet kopioinut toisen kurssin ja teet siihen haluamasi muutokset.
+
+1. Mene muokkamaan haluamaasi kurssin versionta `./content/<kurssin tunnus>/<version nimi>.idl`
+
+### Muutosten saaminen sivustolle
 1. Siirry juuri kansioon
 2. Lisää muutoksesi git-versiohallintaan komennolla `git add .`
 3. Tee muutoksista commit komennolla `git commit -m "<lyhyt kuvaus muutoksista>"`
