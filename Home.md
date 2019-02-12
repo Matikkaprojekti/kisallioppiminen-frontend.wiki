@@ -78,7 +78,8 @@ Jos teit vain uuden version, etsi kurssi tiedostosta ja lisää uusi versio
       },
 ```
 Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
-5. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
-6. Mene selaimella osoitteeseen `localhost:3000`
+
+7. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
+8. Mene selaimella osoitteeseen `localhost:3000`
 
 
