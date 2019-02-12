@@ -115,3 +115,4 @@ Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 ![title, comment and create](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/title_and_message.png)
 
 Nyt pull request on luotu ja muutoksesi päätyy sivustolle sitten kun ylläpitäjä sen hyväksyy.
+Voit halutessasi tehdä lisää muutoksia luomaasi materiaaliin niin kauan, kunnes pull request on hyväksytty.
