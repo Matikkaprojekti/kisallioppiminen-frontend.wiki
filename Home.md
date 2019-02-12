@@ -56,9 +56,9 @@ Jos teet uutta versiota olemassa olevasta kurssista, siirry seuraavaan vaiheesee
  //...
 ]
 ```
-Jos loit kokonaan uuden kurssin täytät kokonaan uuden kurssin tiedot
+Jos loit kokonaan uuden kurssin, luot myös tiedostoon kokonaan uuden kurssin tiedot
 ```
-{
+  {
     "id": <id>,
     "courseName": <kurssin nimi>,
     "quickLinks": [<kurssin osioiden nimet>],
