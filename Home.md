@@ -38,6 +38,11 @@ Voit halutessasi käyttää SSH linkkiä painamalla `Use SSH`, mutta jos et tied
 2. Siirry uuteen kansioon komennolla `cd kisallioppiminen-frontend`
 3. Suorita `npm install`
 
+### Vanhan forkin päivittäminen ajantasalle
+1. Lisää remote alkuperäiseen git repositorioon antamalla komento `git remote add upstream <url>`.
+Url saadaan alkuperäisestä git repositoriosta `clone or download` -nappia painamalla.
+2. sen jälkeen käytä komentoa `git pull upstream master`
+
 ### Uuden kurssin luominen
 jos olet muokkaamassa olemassa olevaa versiota kurssista siirry kohtaan [Olemassa olevan version muokkaaminen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#olemassa-olevan-version-muokkaaminen)
 
