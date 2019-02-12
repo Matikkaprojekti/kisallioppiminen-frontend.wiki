@@ -6,7 +6,10 @@
 
 ### Työympäristön luominen
 1. Forkkaa reposterio itsellesi, aloita painamalla ylhäällä olevaa fork nappulaa
-![Location of forwk button](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_fork_button.png)
+![Location of fork button](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_fork_button.png)
+Nyt tulee esiin ikkuna josta valitset minne forkkaat (yleensä valitset itsesi)
+![You in fork window](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_yourself_from_fork)
+2. Pienen odotuksen jälkeen sinun tulisi päätyä forkkaamaasi reposterioon josta löydät linkin cloonaamista varten painamalla vihreää "clone or download" nappia
 1. Kloonaa projekti `git clone https://github.com/Matikkaprojekti/kisallioppiminen-frontend.git`
 2. Vaihda kansio `cd kisallioppiminen-frontend/`
 3. Suorita `npm install`
