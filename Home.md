@@ -1,5 +1,12 @@
 [suoraan idyll ohjeisiin](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje)
+
 # Kurssimateriaalin luominen ja muokkaus
+Sisällysluettelo
+* [Alkutoimet](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#alkutoimet)
+* [Työympäristön luominen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#ty%C3%B6ymp%C3%A4rist%C3%B6n-luominen)
+* [Uuden kurssin luominen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#uuden-kurssin-luominen)
+* [Olemassa olevan version muokkaaminen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#olemassa-olevan-version-muokkaaminen)
+* [Muutosten saaminen sivustolle](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#muutosten-saaminen-sivustolle)
 
 ### Alkutoimet
 1. Asenna itsellesi [node.js](https://nodejs.org/en/) 
