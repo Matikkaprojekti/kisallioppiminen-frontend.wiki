@@ -3,28 +3,43 @@
 
 ### Alkutoimet
 1. Asenna itsellesi [node.js](https://nodejs.org/en/) 
+2. Luo github tunnus jos sinulla ei sellaista ole
 
 ### Työympäristön luominen
-1. Forkkaa reposterio itsellesi, aloita painamalla ylhäällä olevaa `fork` -nappulaa
+1. Kirjaudu sisään githubiin
+1. Forkkaa repositorio itsellesi, aloita painamalla ylhäällä olevaa `fork` -nappulaa
+
 ![Location of fork button](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_fork_button.png)
+
+
 Nyt tulee esiin ikkuna josta valitset minne forkkaat (yleensä valitset itsesi)
+
+
 ![You in fork window](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_yourself_from_fork.png)
-2. Pienen odotuksen jälkeen sinun tulisi päätyä forkkaamaasi reposterioon josta löydät linkin kloonaamista varten painamalla vihreää `clone or download` -nappia
+
+
+3. Pienen odotuksen jälkeen sinun tulisi päätyä forkkaamaasi repositorioon josta löydät linkin kloonaamista varten painamalla vihreää `clone or download` -nappia
+
+
 ![clone or download](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/clone_or_download.png)
+
+
 Voit halutessasi käyttää SSH linkkiä painamalla `Use SSH`, mutta jos et tiedä kumpaa haluat käyttää, haluat todennäköisesti käyttää HTTPS linkkiä.
-1. Navigoi haluamaasi kansioon ja kloonaa projekti käyttämällä komentorivillä komentoa `git clone <url>`
+
+
+4. Navigoi haluamaasi kansioon ja kloonaa projekti käyttämällä komentorivillä komentoa `git clone <url>`
 2. Siirry uuteen kansioon komennolla `cd kisallioppiminen-frontend`
 3. Suorita `npm install`
 
 ### Uuden kurssin luominen
 
 1. Siirry kurssien materiaalit sisältävään kansioon. `cd content`
-2. Jos luot kokonaan uutta kurssia, luo uusi kansio kurssiasi varten `mkdir <kurssin tunnus>`.
-Jos teet uutta versiota olemassa olevasta kurssista, siirry seuraavaan vaiheeseen.
+2. * Jos luot kokonaan uutta kurssia, luo uusi kansio kurssiasi varten `mkdir <kurssin tunnus>`.
+   * Jos teet uutta versiota olemassa olevasta kurssista, siirry kohtaan 3.
 3. Siirry kurssin kansioon `cd <kurssin tunnus>`.
-3. Luo uusi Idyll-tiedosto `touch <version nimi>.idl`, johon kirjoitetaan koko kurssin sisältö.
+3. Luo uusi Idyll-tiedosto, johon kirjoitetaan koko kurssin sisältö, esimerkiksi komennolla `touch <version nimi>.idl`.
 3. Kurssin sisältö kirjoitetaan [Idyll-kielellä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje).
-4. Kun olet kirjoittanut kurssin siällön, lisää kurssin tiedot `content` -kansiossa olevaan `content_config.json` -tiedostoon. Alla esimerkki ja selitys vaadituista tiedoista ja syntaksista.
+4. Kun olet kirjoittanut kurssin sisällön, lisää kurssin tiedot `content` -kansiossa olevaan `content_config.json` -tiedostoon. Alla esimerkki ja selitys vaadituista tiedoista ja syntaksista.
 ```
 [
   {
@@ -82,4 +97,8 @@ Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 7. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
 8. Mene selaimella osoitteeseen `localhost:3000`
 
-
+### Kurssin saaminen sivustolle
+1. Siirry juuri kansioon
+2. Lisää muutoksesi git-versiohallintaan komennolla `git add .`
+3. Tee muutoksista commit komennolla `git commit -m "<lyhyt kuvaus muutoksista>"`
+4. Nyt voit puskea muutokset (commitin) githubiin komennolla `git push`
