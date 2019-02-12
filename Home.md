@@ -32,7 +32,7 @@ Voit halutessasi käyttää SSH linkkiä painamalla `Use SSH`, mutta jos et tied
 3. Suorita `npm install`
 
 ### Uuden kurssin luominen
-jos olet muokkaamassa olemassa olevaa versiota kurssista siirry [kohtaan Muutosten saaminen sivustolle](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#muutosten-saaminen-sivustolle)
+jos olet muokkaamassa olemassa olevaa versiota kurssista siirry kohtaan [Olemassa olevan version muokkaaminen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#olemassa-olevan-version-muokkaaminen)
 
 1. Siirry kurssien materiaalit sisältävään kansioon. `cd content`
 2. * Jos luot kokonaan uutta kurssia, luo uusi kansio kurssiasi varten `mkdir <kurssin tunnus>`.
@@ -100,7 +100,7 @@ Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 
 ### Olemassa olevan version muokkaaminen
 
-HUOM! On suositeltavaa, että et muokkaa toisten tekemiä versioita ilman heidän lupaa, voit hyvin tehdä oman version johon olet kopioinut toisen kurssin ja teet siihen haluamasi muutokset. Tälööin mene kohtaan [Uuden kurssin luominen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#uuden-kurssin-luominen)
+HUOM! On suositeltavaa, että et muokkaa toisten tekemiä versioita ilman heidän lupaa, voit hyvin tehdä oman version johon olet kopioinut toisen kurssin ja teet siihen haluamasi muutokset. Tällöin mene kohtaan [Uuden kurssin luominen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#uuden-kurssin-luominen)
 
 1. Mene muokkamaan haluamaasi kurssin versiota `./content/<kurssin tunnus>/<version nimi>.idl`
 2. Tässä vielä [idyll ohjeita](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje)
