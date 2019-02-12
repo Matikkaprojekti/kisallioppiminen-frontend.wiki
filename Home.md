@@ -56,7 +56,28 @@ Jos teet uutta versiota olemassa olevasta kurssista, siirry seuraavaan vaiheesee
  //...
 ]
 ```
-
+Jos loit kokonaan uuden kurssin täytät kokonaan uuden kurssin tiedot
+```
+{
+    "id": <id>,
+    "courseName": <kurssin nimi>,
+    "quickLinks": [<kurssin osioiden nimet>],
+    "contentFiles": [
+      {
+        "version": <versio>, 
+        "path": <polku tekemääsi tiedostoon>
+      },
+    ]
+  },
+```
+Jos teit vain uuden version, etsi kurssi tiedostosta ja lisää uusi versio
+```
+      {
+        "version": <versio>, 
+        "path": <polku tekemääsi tiedostoon>
+      },
+```
+Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 5. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
 6. Mene selaimella osoitteeseen `localhost:3000`
 
