@@ -101,4 +101,17 @@ Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 1. Siirry juuri kansioon
 2. Lisää muutoksesi git-versiohallintaan komennolla `git add .`
 3. Tee muutoksista commit komennolla `git commit -m "<lyhyt kuvaus muutoksista>"`
-4. Nyt voit puskea muutokset (commitin) githubiin komennolla `git push`
+4. Nyt voit puskea muutokset (commitin) githubiin komennolla `git push` (Tässä kohtaa sinulta saatetaan kysyä github tunnuksiasi)
+5. Mene nyt oman forkkisi github sivulle, avaa `Pull requests` -tabi ja paina siellä `New pull request`
+
+![Pull request buttons](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/pull_request_buttons.png)
+
+6. Paina `Create pull request`
+
+![Create pull request](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/create_pull_request.png)
+
+7. Lisää sopiva otsikko ja haluamasi kommentti
+
+![title, comment and create](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/title_and_message.png)
+
+Nyt pull request on luotu ja muutoksesi päätyy sivustolle sitten kun ylläpitäjä sen hyväksyy.
