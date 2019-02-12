@@ -5,13 +5,13 @@
 1. Asenna itsellesi [node.js](https://nodejs.org/en/) 
 
 ### Työympäristön luominen
-1. Forkkaa reposterio itsellesi, aloita painamalla ylhäällä olevaa fork nappulaa
+1. Forkkaa reposterio itsellesi, aloita painamalla ylhäällä olevaa `fork` -nappulaa
 ![Location of fork button](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_fork_button.png)
 Nyt tulee esiin ikkuna josta valitset minne forkkaat (yleensä valitset itsesi)
 ![You in fork window](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/find_yourself_from_fork.png)
-2. Pienen odotuksen jälkeen sinun tulisi päätyä forkkaamaasi reposterioon josta löydät linkin kloonaamista varten painamalla vihreää "clone or download" nappia
+2. Pienen odotuksen jälkeen sinun tulisi päätyä forkkaamaasi reposterioon josta löydät linkin kloonaamista varten painamalla vihreää `clone or download` -nappia
 ![clone or download](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/clone_or_download.png)
-Voit halutessasi käyttää SSH linkkiä painamalla "Use SSH", mutta jos et tiedä kumpaa haluat käyttää, haluat todennäköisesti käyttää HTTPS linkkiä.
+Voit halutessasi käyttää SSH linkkiä painamalla `Use SSH`, mutta jos et tiedä kumpaa haluat käyttää, haluat todennäköisesti käyttää HTTPS linkkiä.
 1. Navigoi haluamaasi kansioon ja kloonaa projekti käyttämällä komentorivillä komentoa `git clone <url>`
 2. Siirry uuteen kansioon komennolla `cd kisallioppiminen-frontend`
 3. Suorita `npm install`
@@ -24,7 +24,7 @@ Jos teet uutta versiota olemassa olevasta kurssista, siirry seuraavaan vaiheesee
 3. Siirry kurssin kansioon `cd <kurssin tunnus>`.
 3. Luo uusi Idyll-tiedosto `touch <version nimi>.idl`, johon kirjoitetaan koko kurssin sisältö.
 3. Kurssin sisältö kirjoitetaan [Idyll-kielellä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje).
-4. Lisää kurssin tiedot `content_config.json` -tiedostoon. Alla esimerkki vaadituista tiedoista ja syntaksista.
+4. Lisää kurssin tiedot `content` -kansiossa olevaan `content_config.json` -tiedostoon. Alla esimerkki vaadituista tiedoista ja syntaksista.
 ```
 [
   {
