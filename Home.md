@@ -13,7 +13,7 @@ Nyt tulee esiin ikkuna josta valitset minne forkkaat (yleensä valitset itsesi)
 ![clone or download](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/clone_or_download.png)
 Voit halutessasi käyttää SSH linkkiä painamalla "Use SSH", mutta jos et tiedä kumpaa haluat käyttää, haluat todennäköisesti käyttää HTTPS linkkiä.
 1. Navigoi haluamaasi kansioon ja kloonaa projekti käyttämällä komentorivillä komentoa `git clone <url>`
-2. Vaihda kansio `cd kisallioppiminen-frontend/`
+2. Siirry uuteen kansioon komennolla `cd kisallioppiminen-frontend/`
 3. Suorita `npm install`
 
 ### Uuden kurssin luominen
