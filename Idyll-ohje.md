@@ -1,2 +1,33 @@
-[idyllin omat ohjeet](https://idyll-lang.org/docs)
+[Idyllin omat ohjeet](https://idyll-lang.org/docs)
+
+[Esimerkkiprojekti](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/master/content/maa3/version1.idl)
+
+[Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)
+
 ## Käyttöohje Idyll-kieleen
+Idyll-kielellä voidaan kirjoittaa Markdownia, Latexia, ja tämän lisäksi käyttää sekä Idyllin omia komponentteja, että myös itse luotuja komponentteja. Sekä Idyllin valmiiden, että itse luotujen komponenttien käyttäminen on samanlaista. Komponentteja käytetään seuraavalla tavalla: 
+
+* Kutsutaan komponenttia
+* Lisätään komponentin sisälle muita komponentteja tai tekstiä
+* suljetaan komponentti 
+
+Idyll-kielellä toimenpiteet ovat seuraavat:
+
+[Chapter]
+
+[Equation]1=1[/Equation]
+
+[/Chapter]
+
+Komponenteille voi myös antaa muuttujia niitä kutsuessa. Muuttujia käytetään komponentissa määritetyllä tavalla. Esimerkiksi Chapterille voidaan antaa muuttuja header, joka luo kappaleelle otsikon.
+
+[Chapter header:'LUVUN TAVOITTEET']
+
+Idyll mahdollistaa komponenttien käytön lisäksi Latexilla ja Markdownilla kirjoittamisen. Markdownia ei tarvitse kirjoittaa komponenttien sisään, vaan kaikki teksti voidaan tyylittää Markdownin komennoilla ([Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)). Tekstiä kirjoittaessa tulee kuitenkin muistaa, että kaikki teksti tulkitaan Markdownina.
+
+Latexia voidaan kirjoittaa Equation-komponentin sisään. Esimerkiksi näin: [Equation]1=1[/Equation].
+
+## Idyll-komponentit
+
+Seuraavana on listattu Idyll-komponentteja, ja näille annettavia muuttujia. [Linkistä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/master/content/maa3/version1.idl) löytyy esimerkkiprojekti, joka on kirjoitettu näitä komponentteja käyttäen.
+
