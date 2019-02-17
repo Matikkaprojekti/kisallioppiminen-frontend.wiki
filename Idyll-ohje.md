@@ -5,7 +5,7 @@
 [Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)
 
 ## Käyttöohje Idyll-kieleen
-Idyll-kielellä voidaan kirjoittaa Markdownia, Latexia, ja tämän lisäksi käyttää sekä Idyllin omia komponentteja, että myös itse luotuja komponentteja. Sekä Idyllin valmiiden, että itse luotujen komponenttien käyttäminen on samanlaista. Komponentteja käytetään seuraavalla tavalla: 
+Idyll-kielellä voidaan kirjoittaa Markdownia, Latexia ja tämän lisäksi käyttää sekä Idyllin omia komponentteja, että myös itse luotuja komponentteja. Sekä Idyllin valmiiden, että itse luotujen komponenttien käyttäminen on samanlaista. Komponentteja käytetään seuraavalla tavalla: 
 
 * Kutsutaan komponenttia
 * Lisätään komponentin sisälle muita komponentteja tai tekstiä
@@ -23,7 +23,7 @@ Komponenteille voi myös antaa muuttujia niitä kutsuessa. Muuttujia käytetää
 
 [Chapter header:'LUVUN TAVOITTEET']
 
-Idyll mahdollistaa komponenttien käytön lisäksi Latexilla ja Markdownilla kirjoittamisen. Markdownia ei tarvitse kirjoittaa komponenttien sisään, vaan kaikki teksti voidaan tyylittää Markdownin komennoilla ([Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)). Tekstiä kirjoittaessa tulee kuitenkin muistaa, että kaikki teksti tulkitaan Markdownina.
+Idyll mahdollistaa komponenttien käytön lisäksi Latexilla ja Markdownilla kirjoittamisen. Markdownia ei tarvitse kirjoittaa komponenttien sisään, vaan kaikki teksti voidaan tyylittää Markdownin komennoilla ([Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)). Tekstiä kirjoittaessa tulee kuitenkin muistaa, että kaikki teksti tulkitaan Markdownina. Kun Markdownilla luodaan listoja Idyll-projektiin, niin sisennyksiä ei käytetätä.
 
 Latexia voidaan kirjoittaa Equation-komponentin sisään. Esimerkiksi näin: [Equation]1=1[/Equation].
 
@@ -31,3 +31,17 @@ Latexia voidaan kirjoittaa Equation-komponentin sisään. Esimerkiksi näin: [Eq
 
 Seuraavana on listattu Idyll-komponentteja, ja näille annettavia muuttujia. [Linkistä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/master/content/maa3/version1.idl) löytyy esimerkkiprojekti, joka on kirjoitettu näitä komponentteja käyttäen.
 
+Kaikki komponenttien kutsut päätetään uudella komponentilla, jossa on /-merkki alussa (esimerkki [/CourseMenu]). Header määrittää aina otsikon.
+
+Luvut, Tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
+
+* [CourseMenu]. Komponentin sisään voidaan lisätä [CourseTab]-komponentteja, joilla luodaan linkkejä kurssin eri lukuihin. Linkit tulevat kurssimateriaalin yläpuolelle kaikilla kurssisivuilla. 
+* [CourseTab header:'MAA3' tabId:0 /]. Lisätään [CourseMenu]-komponentin sisälle linkiksi.
+* [CourseSection sectionId:0 ]. CourseSectionilla luodaan uusi luku.
+* [Chapter header:'Kurssin tavoitteet ja keskeiset sisällöt']. Chapterilla luodaan kurssin luvulle uusi kappale.
+* [Definition header:'']. Definitiolla voidaan luoda määritelmiä.
+* [MaterialPicture imagesrc:'/img/maa3/suoraK04.png' /]. Komponentilla luodaa kuva. imagesrc-muuttuja määrittelee kuvan polun.
+* [Exercise header:'TEHTÄVÄ 1.1: SUORAKULMION PINTA-ALA' open:false]. Komponentilla voidaan luoda tehtävä.
+* [Answer]. Vastaus, jota käytetään Exercise-komponentin sisällä.
+* [Theorem header:'KOLMION PINTA-ALA (TEOREEMA 1)']. Määritellään uusi teoria-osuus
+* [Rationalization]. Teorian-osuuden liitteeksi voidaan liittää perustelut teorialle.
