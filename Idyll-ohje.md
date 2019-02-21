@@ -23,7 +23,7 @@ Komponenteille voi myös antaa muuttujia niitä kutsuessa. Muuttujia käytetää
 
 [Chapter header:'LUVUN TAVOITTEET']
 
-Idyll mahdollistaa komponenttien käytön lisäksi Latexilla ja Markdownilla kirjoittamisen. Markdownia ei tarvitse kirjoittaa komponenttien sisään, vaan kaikki teksti voidaan tyylittää Markdownin komennoilla ([Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)). Tekstiä kirjoittaessa tulee kuitenkin muistaa, että kaikki teksti tulkitaan Markdownina. Kun Markdownilla luodaan listoja Idyll-projektiin, niin sisennyksiä ei käytetätä.
+Idyll mahdollistaa komponenttien käytön lisäksi Latexilla ja Markdownilla kirjoittamisen. Markdownia ei tarvitse kirjoittaa komponenttien sisään, vaan kaikki teksti voidaan tyylittää Markdownin komennoilla ([Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)). Tekstiä kirjoittaessa tulee kuitenkin muistaa, että kaikki teksti tulkitaan Markdownina. Markdownin takia sisennyksiä ei käytetä.
 
 Latexia voidaan kirjoittaa Equation-komponentin sisään. Esimerkiksi näin: [Equation]1=1[/Equation].
 
