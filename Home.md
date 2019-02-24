@@ -1,4 +1,5 @@
-[suoraan idyll ohjeisiin](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje)
+### Linkit
+[Idyll-ohjeet](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje)
 
 # Kurssimateriaalin luominen ja muokkaus
 Sisällysluettelo
