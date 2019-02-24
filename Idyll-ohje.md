@@ -1,8 +1,12 @@
+### Linkit
+
 [Idyllin omat ohjeet](https://idyll-lang.org/docs)
 
 [Esimerkkiprojekti](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/master/content/maa3/version1.idl)
 
 [Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)
+
+[KaTeX:n tukemat funktiot](https://katex.org/docs/supported.html)
 
 ## Käyttöohje Idyll-kieleen
 Idyll-kielellä voidaan kirjoittaa Markdownia, Latexia ja tämän lisäksi käyttää sekä Idyllin omia komponentteja, että myös itse luotuja komponentteja. Sekä Idyllin valmiiden, että itse luotujen komponenttien käyttäminen on samanlaista. Komponentteja käytetään seuraavalla tavalla: 
