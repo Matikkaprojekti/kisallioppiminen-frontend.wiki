@@ -11,7 +11,7 @@
 Sisällysluettelo
 
 * [Käyttöohje Idyll-kieleen](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje#k%C3%A4ytt%C3%B6ohje-idyll-kieleen)
-* [LaTeX dokumentaatio](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje#idyll-komponentit)
+* [Idyll-komponentit](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje#idyll-komponentit)
 * [LaTeX:n käyttö](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje#latexn-k%C3%A4ytt%C3%B6)
 
 # Käyttöohje Idyll-kieleen
