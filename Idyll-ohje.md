@@ -60,6 +60,8 @@ Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 * [Theorem header:'KOLMION PINTA-ALA (TEOREEMA 1)']. Määritellään uusi teoria-osuus ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20theorem%20and%20rationalization.png)
 * [Rationalization]. Teorian-osuuden liitteeksi voidaan liittää perustelut teorialle.
 
+![alt](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/kokokuva.png)
+
 ## LaTeX:n käyttö
 
 Materiaaliin on mahdollista kirjoittaa funktiota ja matemaattisia ilmaisuja käyttäen Idyll-komponenttia Equation. Kyseinen komponenttia käyttää KaTeXia, joka voi kirjoittaa samoilla ilmaisuilla kuin LaTeXia. Matemaattiset ilmaisut kirjoitetaan suoraan [Equation]-komponentin sisään.
