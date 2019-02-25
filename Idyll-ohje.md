@@ -67,7 +67,7 @@ Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 Materiaaliin on mahdollista kirjoittaa funktiota ja matemaattisia ilmaisuja käyttäen Idyll-komponenttia Math. Kyseinen komponenttia käyttää KaTeXia, joka voi kirjoittaa samoilla ilmaisuilla kuin LaTeXia. Matemaattiset ilmaisut kirjoitetaan suoraan [Math]-komponentin sisään.
 
 Esimerkiksi:
-* [Math]\text{Noin} 29 \%[/Math]
+* [Math]\text{Noin} 29 \\%[/Math]
 * [Math]\frac {(a+x)h}{2}[/Math]
 
 Lisää apua ja dokumentaatiota LaTeX:n ja KaTeX:n käyttöön löytyy seuraavissa linkeissä:
