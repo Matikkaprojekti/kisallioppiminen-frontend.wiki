@@ -25,7 +25,7 @@ Idyll-kielellä toimenpiteet ovat seuraavat:
 
 [Chapter]
 
-[Equation]1=1[/Equation]
+[Math]1=1[/Math]
 
 [/Chapter]
 
@@ -35,7 +35,7 @@ Komponenteille voi myös antaa muuttujia niitä kutsuessa. Muuttujia käytetää
 
 Idyll mahdollistaa komponenttien käytön lisäksi myös LaTeXilla ja Markdownilla kirjoittamisen. Markdownia ei tarvitse kirjoittaa komponenttien sisään, vaan kaikki teksti voidaan tyylittää Markdownin komennoilla ([Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)). Tekstiä kirjoittaessa tulee kuitenkin muistaa, että kaikki teksti tulkitaan Markdownina. Markdownin takia sisennyksiä ei käytetä.
 
-Latexia voidaan kirjoittaa Equation-komponentin sisään. Esimerkiksi näin: [Equation]1=1[/Equation].
+Latexia voidaan kirjoittaa Math-komponentin sisään. Esimerkiksi näin: [Math]1=1[/Math].
 
 ## Idyll-komponentit
 
@@ -52,7 +52,7 @@ Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 * [Chapter header:'Kurssin tavoitteet ja keskeiset sisällöt']. Chapterilla luodaan kurssin luvulle uusi kappale.
 ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter.png)
 * [Definition header:'']. Definitiolla voidaan luoda määritelmiä. ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20definition.png)
-* [MaterialPicture imagesrc:'/img/maa3/suoraK04.png' /]. Komponentilla luodaa kuva. imagesrc-muuttuja määrittelee kuvan polun. ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20image.png)
+* [Picture imagesrc:'/img/maa3/suoraK04.png' /]. Komponentilla luodaa kuva. imagesrc-muuttuja määrittelee kuvan polun. ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20image.png)
 * [Exercise header:'SUORAKULMION PINTA-ALA']. Komponentilla voidaan luoda tehtävä. Tehtävissä on automaattinen numerointi.
 * [Answer]. Vastaus, jota käytetään Exercise-komponentin sisällä.
 ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20exercise%20and%20answer.png)
@@ -64,11 +64,11 @@ Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 
 ## LaTeX:n käyttö
 
-Materiaaliin on mahdollista kirjoittaa funktiota ja matemaattisia ilmaisuja käyttäen Idyll-komponenttia Equation. Kyseinen komponenttia käyttää KaTeXia, joka voi kirjoittaa samoilla ilmaisuilla kuin LaTeXia. Matemaattiset ilmaisut kirjoitetaan suoraan [Equation]-komponentin sisään.
+Materiaaliin on mahdollista kirjoittaa funktiota ja matemaattisia ilmaisuja käyttäen Idyll-komponenttia Math. Kyseinen komponenttia käyttää KaTeXia, joka voi kirjoittaa samoilla ilmaisuilla kuin LaTeXia. Matemaattiset ilmaisut kirjoitetaan suoraan [Math]-komponentin sisään.
 
 Esimerkiksi:
-* [Equation]\text{Noin} 29 \%[/Equation]
-* [Equation]\frac {(a+x)h}{2}[/Equation]
+* [Math]\text{Noin} 29 \%[/Math]
+* [Math]\frac {(a+x)h}{2}[/Math]
 
 Lisää apua ja dokumentaatiota LaTeX:n ja KaTeX:n käyttöön löytyy seuraavissa linkeissä:
 * [KaTeX:n tukemat funktiot](https://katex.org/docs/supported.html)
