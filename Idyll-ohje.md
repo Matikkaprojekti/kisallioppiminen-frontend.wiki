@@ -44,7 +44,7 @@ Seuraavana on listattu Idyll-komponentteja, ja näille annettavia muuttujia. [T�
 Vielä hieman yleisiä ohjeita komponenttien käyttämiseen. Idyll-komponenttien ja tekstin välissä tulee olla rivinvaihto. Kaikki komponenttien kutsut päätetään uudella komponentilla, jossa on /-merkki alussa (esimerkki [/CourseMenu]). Header määrittää aina otsikon.
 
 Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
-
+* [CourseNumberer]. On komponentti jonka sisälle laitetaan koko kurssi, sen avulla tehdään kaikki automaattinen numerointi (esim. tehtävät ja kurssin osat)
 * [CourseMenu]. Komponentin sisään voidaan lisätä [CourseTab]-komponentteja, joilla luodaan linkkejä kurssin eri lukuihin. Linkit tulevat kurssimateriaalin yläpuolelle kaikilla kurssisivuilla. 
 ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/coursetab.png)
 * [CourseTab header:'MAA3' /]. Lisätään [CourseMenu]-komponentin sisälle linkiksi.
