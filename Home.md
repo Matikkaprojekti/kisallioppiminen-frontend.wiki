@@ -108,6 +108,7 @@ Jos teit vain uuden version, etsi kurssi tiedostosta ja lisää uusi versio
 ```
 Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 
+7. Aja scripti kansiossa oleva scripti `createUuids.js`, joka luo tehtäville niiden uniikit UUID:t. Projektin juuri kansiossa tämä onnistuu komennolla `node ./scripts/createUuids.js`
 7. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
 8. Mene selaimella osoitteeseen `localhost:3000`
 
@@ -118,6 +119,7 @@ HUOM! On suositeltavaa, että et muokkaa toisten tekemiä versioita ilman heidä
 1. Mene muokkamaan haluamaasi kurssin versiota `./content/<kurssin tunnus>/<version nimi>.idl`
 2. Tässä vielä [idyll ohjeita](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki/Idyll-ohje)
 2. Koska uusia tiedostoja tai kansioita ei luotu voit tallentamisen jälkeen jatkaa eteenpäin
+4. Jos lisäsit tehtäviä, aja scripti kansiossa oleva scripti `createUuids.js`, joka luo tehtäville niiden uniikit UUID:t. Projektin juuri kansiossa tämä onnistuu komennolla `node ./scripts/createUuids.js`
 
 ### Muutosten saaminen sivustolle
 1. Siirry juuri kansioon
