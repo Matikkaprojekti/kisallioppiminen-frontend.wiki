@@ -25,7 +25,7 @@ Idyll-kielellä toimenpiteet ovat seuraavat:
 
 [Chapter]
 
-[Math]1=1[/Math]
+[Equation]1=1[/Equation]
 
 [/Chapter]
 
@@ -35,7 +35,7 @@ Komponenteille voi myös antaa muuttujia niitä kutsuessa. Muuttujia käytetää
 
 Idyll mahdollistaa komponenttien käytön lisäksi myös LaTeXilla ja Markdownilla kirjoittamisen. Markdownia ei tarvitse kirjoittaa komponenttien sisään, vaan kaikki teksti voidaan tyylittää Markdownin komennoilla ([Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)). Tekstiä kirjoittaessa tulee kuitenkin muistaa, että kaikki teksti tulkitaan Markdownina. Markdownin takia sisennyksiä ei käytetä.
 
-Latexia voidaan kirjoittaa Math-komponentin sisään. Esimerkiksi näin: [Math]1=1[/Math].
+Latexia voidaan kirjoittaa Equation-komponentin sisään. Esimerkiksi näin: [Equation]1=1[/Equation].
 
 ## Idyll-komponentit
 
@@ -64,11 +64,11 @@ Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 
 ## LaTeX:n käyttö
 
-Materiaaliin on mahdollista kirjoittaa funktiota ja matemaattisia ilmaisuja käyttäen Idyll-komponenttia Math. Kyseinen komponenttia käyttää KaTeXia, joka voi kirjoittaa samoilla ilmaisuilla kuin LaTeXia. Matemaattiset ilmaisut kirjoitetaan suoraan [Math]-komponentin sisään.
+Materiaaliin on mahdollista kirjoittaa funktiota ja matemaattisia ilmaisuja käyttäen Idyll-komponenttia Equation. Kyseinen komponenttia käyttää KaTeXia, joka voi kirjoittaa samoilla ilmaisuilla kuin LaTeXia. Matemaattiset ilmaisut kirjoitetaan suoraan [Equation]-komponentin sisään.
 
 Esimerkiksi:
-* [Math]\text{Noin} 29 \\%[/Math]
-* [Math]\frac {(a+x)h}{2}[/Math]
+* [Equation]\text{Noin} 29 \\%[/Equation]
+* [Equation]\frac {(a+x)h}{2}[/Equation]
 
 Lisää apua ja dokumentaatiota LaTeX:n ja KaTeX:n käyttöön löytyy seuraavissa linkeissä:
 * [KaTeX:n tukemat funktiot](https://katex.org/docs/supported.html)
