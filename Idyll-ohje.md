@@ -53,12 +53,12 @@ Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter.png)
 * [Definition header:'']. Definitiolla voidaan luoda määritelmiä. ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20definition.png)
 * [Picture imagesrc:'/img/maa3/suoraK04.png' /]. Komponentilla luodaa kuva. imagesrc-muuttuja määrittelee kuvan polun. ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20image.png)
-* [Exercise header:'SUORAKULMION PINTA-ALA']. Komponentilla voidaan luoda tehtävä. Tehtävissä on automaattinen numerointi.
+* [Exercise header:'SUORAKULMION PINTA-ALA' open:true]. Komponentilla voidaan luoda tehtävä. Tehtävissä on automaattinen numerointi. Open-parametri ei ole pakollinen, vaan voidaan lisätä mikäli halutaan tehtävän olevan valmiiksi auki. Exercise-komponentti sisältää myös UUID:n, joka lisätään ajamalla scripti. Tarkemmat ohjeet [täällä.](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/wiki#uuden-kurssin-luominen)
 * [Answer]. Vastaus, jota käytetään Exercise-komponentin sisällä.
 ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20exercise%20and%20answer.png)
 
 * [Theorem header:'KOLMION PINTA-ALA (TEOREEMA 1)']. Määritellään uusi teoria-osuus ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20theorem%20and%20rationalization.png)
-* [Rationalization]. Teorian-osuuden liitteeksi voidaan liittää perustelut teorialle.
+* [Proof]. Teorian-osuuden liitteeksi voidaan liittää perustelut teorialle.
 
 ![alt](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/kokokuva.png)
 
