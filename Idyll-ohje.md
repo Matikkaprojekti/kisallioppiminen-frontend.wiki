@@ -45,10 +45,10 @@ Vielä hieman yleisiä ohjeita komponenttien käyttämiseen. Idyll-komponenttien
 
 Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 * [CourseNumberer]. On komponentti jonka sisälle laitetaan koko kurssi, sen avulla tehdään kaikki automaattinen numerointi (esim. tehtävät ja kurssin osat)
-* [CourseMenu]. Komponentin sisään voidaan lisätä [CourseTab]-komponentteja, joilla luodaan linkkejä kurssin eri lukuihin. Linkit tulevat kurssimateriaalin yläpuolelle kaikilla kurssisivuilla. 
-![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/coursetab.png)
-* [CourseTab header:'MAA3' /]. Lisätään [CourseMenu]-komponentin sisälle linkiksi.
-* [CourseSection]. CourseSectionilla luodaan uusi luku. Luvut numeroitaan automaattisesti.
+* [CourseMenu]. Kurssimenu luodaan ja numeroidaan automaattisesti. Riittää, että kirjoitat osioiden otsikot CourseSection komponentin header-kenttään.
+
+    ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/coursetab.png)
+* [CourseSection header:'2. asteen yhtälöt']. CourseSectionilla luodaan uusi luku. Luvut numeroitaan automaattisesti.
 * [Chapter header:'Kurssin tavoitteet ja keskeiset sisällöt']. Chapterilla luodaan kurssin luvulle uusi kappale.
 ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter.png)
 * [Definition header:'']. Definitiolla voidaan luoda määritelmiä. ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20definition.png)
