@@ -4,7 +4,6 @@
 * [Esimerkkiprojekti](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/master/content/maa3/version1.idl)
 * [Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)
 * [KaTeX:n tukemat funktiot](https://katex.org/docs/supported.html)
-* [LaTeX dokumentaatio](https://katex.org/docs/supported.html)
 
 # Idyll-ohje
 
