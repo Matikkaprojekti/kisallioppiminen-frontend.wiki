@@ -4,6 +4,7 @@
 * [Esimerkkiprojekti](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/master/content/maa3/version1.idl)
 * [Githubin Markdown ohjeet](https://guides.github.com/features/mastering-markdown/)
 * [KaTeX:n tukemat funktiot](https://katex.org/docs/supported.html)
+* [LaTeX dokumentaatio](https://www.latex-project.org/help/documentation/)
 
 # Idyll-ohje
 
@@ -40,11 +41,11 @@ Latexia voidaan kirjoittaa Equation-komponentin sisään. Esimerkiksi näin: [Eq
 
 Seuraavana on listattu Idyll-komponentteja, ja näille annettavia muuttujia. [Tästä linkistä](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/master/content/Example%20course/version1.idl) löytyy esimerkkiprojekti, joka on kirjoitettu näitä komponentteja käyttäen.
 
-Vielä hieman yleisiä ohjeita komponenttien käyttämiseen. Idyll-komponenttien ja tekstin välissä tulee olla rivinvaihto. Kaikki komponenttien kutsut päätetään uudella komponentilla, jossa on /-merkki alussa (esimerkki [/CourseMenu]). Header määrittää aina otsikon.
+Vielä hieman yleisiä ohjeita komponenttien käyttämiseen. Idyll-komponenttien ja tekstin välissä tulee olla rivinvaihto. Kaikki komponenttien kutsut päätetään uudella komponentilla, jossa on /-merkki alussa (esimerkki [/Chapter]). Header määrittää aina otsikon.
 
 Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 * [CourseNumberer]. On komponentti jonka sisälle laitetaan koko kurssi, sen avulla tehdään kaikki automaattinen numerointi (esim. tehtävät ja kurssin osat)
-* [CourseMenu]. Kurssimenu luodaan ja numeroidaan automaattisesti. Riittää, että kirjoitat osioiden otsikot CourseSection komponentin header-kenttään.
+* Kurssimenu luodaan ja numeroidaan automaattisesti. Riittää, että kirjoitat osioiden otsikot CourseSection komponentin header-kenttään.
 
     ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/coursetab.png)
 * [CourseSection header:'2. asteen yhtälöt']. CourseSectionilla luodaan uusi luku. Luvut numeroitaan automaattisesti.
@@ -71,4 +72,4 @@ Esimerkiksi:
 
 Lisää apua ja dokumentaatiota LaTeX:n ja KaTeX:n käyttöön löytyy seuraavissa linkeissä:
 * [KaTeX:n tukemat funktiot](https://katex.org/docs/supported.html)
-* [LaTeX dokumentaatio](https://katex.org/docs/supported.html)
+* [LaTeX dokumentaatio](https://www.latex-project.org/help/documentation/)
