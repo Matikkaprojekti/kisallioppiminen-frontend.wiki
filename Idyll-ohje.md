@@ -57,8 +57,8 @@ Luvut, tehtävät ja vastaukset ovat piilotettavissa ja avattavissa uudelleen.
 * [Answer]. Vastaus, jota käytetään Exercise-komponentin sisällä.
 ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20exercise%20and%20answer.png)
 
-* [Theorem header:'KOLMION PINTA-ALA (TEOREEMA 1)']. Määritellään uusi teoria-osuus ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter%20with%20theorem%20and%20rationalization.png)
-* [Proof]. Teorian-osuuden liitteeksi voidaan liittää perustelut teorialle.
+* [Theorem header:'KOLMION PINTA-ALA (TEOREEMA 1)']. Määritellään uusi teoria-osuus.
+* [Proof]. Teorian-osuuden liitteeksi voidaan liittää myös perustelut teorialle. ![alt text](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/chapter_with_theorem_and_proof.png)
 
 ![alt](https://github.com/Matikkaprojekti/kisallioppiminen-frontend/blob/wiki-kuvat/Images/komponenttikuvat/kokokuva.png)
 
