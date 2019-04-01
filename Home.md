@@ -108,9 +108,10 @@ Jos teit vain uuden version, etsi kurssi tiedostosta ja lisää uusi versio
 ```
 Id on kurssin uniikki tunniste , joka pitää valitettavasti nyt laittaa itse.
 
-7. Aja `scripts` kansiossa oleva scripti `createUuids.js`, joka luo tehtäville niiden uniikit UUID:t. Projektin juurikansiossa tämä onnistuu komennolla `node ./scripts/createUuids.js`
-7. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
-8. Mene selaimella osoitteeseen `localhost:3000`
+7. Jos käytit materiaalin pohjana jotain jo olemassa olevaa kurssia (tai esimerkki kurssipohjaa), varmista, ettei tehtävä komponenteissa ole UUID-kenttiä. Ne luodaan automaattisesti, eikä kahden eri kurssin tai kurssiversion tehtävillä voi olla samaa UUID:tä.
+8. Aja `scripts` kansiossa oleva scripti `createUuids.js`, joka luo tehtäville niiden uniikit UUID:t. Projektin juurikansiossa tämä onnistuu komennolla `node ./scripts/createUuids.js`
+9. Esikatsele käynnistämällä sovellus paikallisesti komennolla `npm run watch`
+10. Mene selaimella osoitteeseen `localhost:3000`
 
 ### Olemassa olevan version muokkaaminen
 
