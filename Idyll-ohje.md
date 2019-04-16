@@ -19,7 +19,7 @@ Idyll-kielellä voidaan kirjoittaa Markdownia, LaTeXia (KaTeX) ja tämän lisäk
 
 * Kutsutaan komponenttia
 * Lisätään komponentin sisälle muita komponentteja tai tekstiä
-* suljetaan komponentti 
+* Suljetaan komponentti 
 
 Idyll-kielellä toimenpiteet ovat seuraavat:
 
